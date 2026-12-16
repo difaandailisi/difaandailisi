@@ -149,14 +149,20 @@ if ($LASTEXITCODE -ne 0) {
   throw 'GitHub CLI 尚未登录，请先运行 gh auth login。'
 }
 
-$repoJson = & $gh repo view "$Owner/$RepoName" --json createdAt,nameWithOwner 2>&1
+$repoMeta = & $gh repo view "$Owner/$RepoName" --json createdAt,nameWithOwner --jq '[.createdAt, .nameWithOwner] | @tsv' 2>&1
 if ($LASTEXITCODE -ne 0) {
-  throw "无法读取仓库 $Owner/$RepoName：$repoJson"
+  throw "无法读取仓库 $Owner/$RepoName：$repoMeta"
 }
 
-$repoInfo = $repoJson | Out-String | ConvertFrom-Json
+$metaLine = ($repoMeta | Select-Object -First 1).ToString().Trim()
+$metaParts = $metaLine -split "`t"
+if ($metaParts.Count -lt 2) {
+  throw "无法解析仓库信息：$metaLine"
+}
+$createdAtRaw = $metaParts[0]
+$repoFullName = $metaParts[1]
 $createdAt = [datetime]::Parse(
-  $repoInfo.createdAt,
+  $createdAtRaw,
   [System.Globalization.CultureInfo]::InvariantCulture,
   [System.Globalization.DateTimeStyles]::RoundtripKind
 ).ToUniversalTime()
@@ -165,7 +171,7 @@ $target = $createdAt.AddMinutes($DelayMinutes)
 $now = (Get-Date).ToUniversalTime()
 $waitSeconds = [int][Math]::Max(0, [Math]::Ceiling(($target - $now).TotalSeconds))
 
-Write-Log "仓库：$($repoInfo.nameWithOwner)"
+Write-Log "仓库：$repoFullName"
 Write-Log "创建时间：$($createdAt.ToString('u'))"
 Write-Log "目标触发时间：$($target.ToString('u'))（约 $waitSeconds 秒后）"
 Write-Log "日志：$LogPath"
