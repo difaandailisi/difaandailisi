@@ -9,7 +9,7 @@
 
 ---
 
-## 十一个仓库
+## 十二个仓库
 
 | 仓库 | 一句话 | 状态 |
 |---|---|---|
@@ -20,6 +20,7 @@
 | **[123 云盘助手技能](https://github.com/difaandailisi/p123)** | 一个 WorkBuddy 技能：扫码登录 / 文件管理 / 秒传上传 / 下载会员限制如实报告，命令行即可驱动 | 可复用技能，CC BY-SA 4.0 |
 | **[RikkaHub 聊天记录和文件导出](https://github.com/difaandailisi/rikkahub-chat-export)** | 把 RikkaHub 备份还原成 Markdown/TXT/PDF（含 AI 思考过程），网页版零安装离线 + Python CLI，纯本地解析 | 可运行，MIT |
 | **[dsh-capability-router](https://github.com/difaandailisi/dsh-capability-router)** | 一句自然语言需求，跨「已装技能 / DSH 插件 / MCP」三类能力统一检索，返回带命中理由的候选（纯本地、零依赖、只读） | 可复用插件 + 技能，MIT |
+| **[Workbuddy Uac Admin Elevation](https://github.com/difaandailisi/workbuddy-uac-admin-elevation)** | WorkBuddy skill: request UAC elevation to run PowerShell tasks as administrator | 新建仓库 |
 | **[New Net8 Davinci Nvidia Compute Toolbox](https://github.com/difaandailisi/new-net8-davinci-nvidia-compute-toolbox)** | 达芬奇算力卡工具箱 (C# .NET 8) — 修复 Tesla V100 / headless 计算卡跑 DaVinci Resolve 报 GPU memory is full。Fixes false "GPU memory is full" / black preview on headless NVIDIA compute cards by pinning OpenGL + CUDA interop to one GPU (OpenGL ICD / nvoglv64 / Main Display GPU). | 新建仓库 |
 | **[Davinci Nvidia Compute Toolbox](https://github.com/difaandailisi/davinci-nvidia-compute-toolbox)** | DaVinci Resolve on NVIDIA compute cards (Tesla V100 etc.): toolbox, scripts and notes to unlock full features and fix errors. 达芬奇算力卡工具箱：Tesla V100 等计算卡跑 DaVinci Resolve 的工具、脚本与解锁 full 报错的资料整理。 | 新建仓库 |
 | **[Neural Skill Router](https://github.com/difaandailisi/neural-skill-router)** | Neural morphological capability router: intention-driven skill/MCP activation algorithm prototype | 新建仓库 |
@@ -204,6 +205,14 @@ MIT 许可。维护 / 贡献须知见仓库内的 `AGENTS.md`。
 
 ---
 
+## Workbuddy Uac Admin Elevation
+
+WorkBuddy skill: request UAC elevation to run PowerShell tasks as administrator
+
+> 本条目由 Profile 同步 Action 自动生成。编辑 profile-data.json 可改为完整介绍。
+
+---
+
 ## New Net8 Davinci Nvidia Compute Toolbox
 
 达芬奇算力卡工具箱 (C# .NET 8) — 修复 Tesla V100 / headless 计算卡跑 DaVinci Resolve 报 GPU memory is full。Fixes false "GPU memory is full" / black preview on headless NVIDIA compute cards by pinning OpenGL + CUDA interop to one GPU (OpenGL ICD / nvoglv64 / Main Display GPU).
@@ -276,6 +285,7 @@ Screenshots for Microsoft Edge Add-ons developer enrollment bug report
 | 123 云盘助手技能 | CC BY-SA 4.0 |
 | RikkaHub 聊天记录和文件导出 | MIT |
 | dsh-capability-router | MIT |
+| workbuddy-uac-admin-elevation | MIT |
 | new-net8-davinci-nvidia-compute-toolbox | MIT |
 | davinci-nvidia-compute-toolbox | MIT |
 | neural-skill-router | 未声明 |
