@@ -21,7 +21,7 @@
 | **[RikkaHub 聊天记录和文件导出](https://github.com/difaandailisi/rikkahub-chat-export)** | 把 RikkaHub 备份还原成 Markdown/TXT/PDF（含 AI 思考过程），网页版零安装离线 + Python CLI，纯本地解析 | 可运行，MIT |
 | **[dsh-capability-router](https://github.com/difaandailisi/dsh-capability-router)** | 一句自然语言需求，跨「已装技能 / DSH 插件 / MCP」三类能力统一检索，返回带命中理由的候选（纯本地、零依赖、只读） | 可复用插件 + 技能，MIT |
 | **[Workbuddy Uac Admin Elevation](https://github.com/difaandailisi/workbuddy-uac-admin-elevation)** | WorkBuddy skill: request UAC elevation to run PowerShell tasks as administrator | 新建仓库 |
-| **[New Net8 Davinci Nvidia Compute Toolbox](https://github.com/difaandailisi/new-net8-davinci-nvidia-compute-toolbox)** | 达芬奇算力卡工具箱 (C# .NET 8) — 修复 Tesla V100 / headless 计算卡跑 DaVinci Resolve 报 GPU memory is full。Fixes false "GPU memory is full" / black preview on headless NVIDIA compute cards by pinning OpenGL + CUDA interop to one GPU (OpenGL ICD / nvoglv64 / Main Display GPU). | 新建仓库 |
+| **[New Net8 Davinci Nvidia Compute Toolbox](https://github.com/difaandailisi/new-net8-davinci-nvidia-compute-toolbox)** | Fix DaVinci Resolve GPU memory is full on Tesla V100 / headless NVIDIA compute cards (OpenGL ICD): pin OpenGL + CUDA interop to one GPU. C# .NET 8 / WebView2 toolbox. | 新建仓库 |
 | **[Davinci Nvidia Compute Toolbox](https://github.com/difaandailisi/davinci-nvidia-compute-toolbox)** | DaVinci Resolve on NVIDIA compute cards (Tesla V100 etc.): toolbox, scripts and notes to unlock full features and fix errors. 达芬奇算力卡工具箱：Tesla V100 等计算卡跑 DaVinci Resolve 的工具、脚本与解锁 full 报错的资料整理。 | 新建仓库 |
 | **[Neural Skill Router](https://github.com/difaandailisi/neural-skill-router)** | Neural morphological capability router: intention-driven skill/MCP activation algorithm prototype | 新建仓库 |
 | **[Edge Addons Feedback Assets](https://github.com/difaandailisi/edge-addons-feedback-assets)** | Screenshots for Microsoft Edge Add-ons developer enrollment bug report | 新建仓库 |
@@ -215,7 +215,7 @@ WorkBuddy skill: request UAC elevation to run PowerShell tasks as administrator
 
 ## New Net8 Davinci Nvidia Compute Toolbox
 
-达芬奇算力卡工具箱 (C# .NET 8) — 修复 Tesla V100 / headless 计算卡跑 DaVinci Resolve 报 GPU memory is full。Fixes false "GPU memory is full" / black preview on headless NVIDIA compute cards by pinning OpenGL + CUDA interop to one GPU (OpenGL ICD / nvoglv64 / Main Display GPU).
+Fix DaVinci Resolve GPU memory is full on Tesla V100 / headless NVIDIA compute cards (OpenGL ICD): pin OpenGL + CUDA interop to one GPU. C# .NET 8 / WebView2 toolbox.
 
 > 本条目由 Profile 同步 Action 自动生成。编辑 profile-data.json 可改为完整介绍。
 
