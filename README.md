@@ -9,7 +9,7 @@
 
 ---
 
-## 十二个仓库
+## 十四个仓库
 
 | 仓库 | 一句话 | 状态 |
 |---|---|---|
@@ -20,6 +20,8 @@
 | **[123 云盘助手技能](https://github.com/difaandailisi/p123)** | 一个 WorkBuddy 技能：扫码登录 / 文件管理 / 秒传上传 / 下载会员限制如实报告，命令行即可驱动 | 可复用技能，CC BY-SA 4.0 |
 | **[RikkaHub 聊天记录和文件导出](https://github.com/difaandailisi/rikkahub-chat-export)** | 把 RikkaHub 备份还原成 Markdown/TXT/PDF（含 AI 思考过程），网页版零安装离线 + Python CLI，纯本地解析 | 可运行，MIT |
 | **[dsh-capability-router](https://github.com/difaandailisi/dsh-capability-router)** | 一句自然语言需求，跨「已装技能 / DSH 插件 / MCP」三类能力统一检索，返回带命中理由的候选（纯本地、零依赖、只读） | 可复用插件 + 技能，MIT |
+| **[Esp01s Servo Finger Switch](https://github.com/difaandailisi/esp01s-servo-finger-switch)** | ESP-01S + SG90 舵机远程手指开关：点灯 Blinker 固件、App 界面配置、接线图与 STL 模型 | 新建仓库 |
+| **[Sg S16w1 Reverse](https://github.com/difaandailisi/sg-s16w1-reverse)** | SG-S16W1 智能插座（RTL8710AF）逆向研究档案：硬件拆机、配网实证、sign 逆向、云链与封顶结论 | 新建仓库 |
 | **[Workbuddy Uac Admin Elevation](https://github.com/difaandailisi/workbuddy-uac-admin-elevation)** | WorkBuddy skill: request UAC elevation to run PowerShell tasks as administrator | 新建仓库 |
 | **[New Net8 Davinci Nvidia Compute Toolbox](https://github.com/difaandailisi/new-net8-davinci-nvidia-compute-toolbox)** | Fix DaVinci Resolve GPU memory is full on Tesla V100 / headless NVIDIA compute cards (OpenGL ICD): pin OpenGL + CUDA interop to one GPU. C# .NET 8 / WebView2 toolbox. | 新建仓库 |
 | **[Davinci Nvidia Compute Toolbox](https://github.com/difaandailisi/davinci-nvidia-compute-toolbox)** | DaVinci Resolve on NVIDIA compute cards (Tesla V100 etc.): toolbox, scripts and notes to unlock full features and fix errors. 达芬奇算力卡工具箱：Tesla V100 等计算卡跑 DaVinci Resolve 的工具、脚本与解锁 full 报错的资料整理。 | 新建仓库 |
@@ -205,6 +207,22 @@ MIT 许可。维护 / 贡献须知见仓库内的 `AGENTS.md`。
 
 ---
 
+## Esp01s Servo Finger Switch
+
+ESP-01S + SG90 舵机远程手指开关：点灯 Blinker 固件、App 界面配置、接线图与 STL 模型
+
+> 本条目由 Profile 同步 Action 自动生成。编辑 profile-data.json 可改为完整介绍。
+
+---
+
+## Sg S16w1 Reverse
+
+SG-S16W1 智能插座（RTL8710AF）逆向研究档案：硬件拆机、配网实证、sign 逆向、云链与封顶结论
+
+> 本条目由 Profile 同步 Action 自动生成。编辑 profile-data.json 可改为完整介绍。
+
+---
+
 ## Workbuddy Uac Admin Elevation
 
 WorkBuddy skill: request UAC elevation to run PowerShell tasks as administrator
@@ -285,6 +303,8 @@ Screenshots for Microsoft Edge Add-ons developer enrollment bug report
 | 123 云盘助手技能 | CC BY-SA 4.0 |
 | RikkaHub 聊天记录和文件导出 | MIT |
 | dsh-capability-router | MIT |
+| esp01s-servo-finger-switch | MIT |
+| sg-s16w1-reverse | 未声明 |
 | workbuddy-uac-admin-elevation | MIT |
 | new-net8-davinci-nvidia-compute-toolbox | MIT |
 | davinci-nvidia-compute-toolbox | MIT |
