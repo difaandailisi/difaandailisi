@@ -9,7 +9,7 @@
 
 ---
 
-## 十六个仓库
+## 十八个仓库
 
 | 仓库 | 一句话 | 状态 |
 |---|---|---|
@@ -20,6 +20,8 @@
 | **[123 云盘助手技能](https://github.com/difaandailisi/p123)** | 一个 WorkBuddy 技能：扫码登录 / 文件管理 / 秒传上传 / 下载会员限制如实报告，命令行即可驱动 | 可复用技能，CC BY-SA 4.0 |
 | **[RikkaHub 聊天记录和文件导出](https://github.com/difaandailisi/rikkahub-chat-export)** | 把 RikkaHub 备份还原成 Markdown/TXT/PDF（含 AI 思考过程），网页版零安装离线 + Python CLI，纯本地解析 | 可运行，MIT |
 | **[dsh-capability-router](https://github.com/difaandailisi/dsh-capability-router)** | 一句自然语言需求，跨「已装技能 / DSH 插件 / MCP」三类能力统一检索，返回带命中理由的候选（纯本地、零依赖、只读） | 可复用插件 + 技能，MIT |
+| **[Workbuddy Capability Router Hook](https://github.com/difaandailisi/workbuddy-capability-router-hook)** | WorkBuddy capability-router hook & per-session skill attention ledger (fail-open, directory-whitelisted) | 新建仓库 |
+| **[Cylindrical Knurl](https://github.com/difaandailisi/cylindrical-knurl)** | 圆柱面菱形滚花生成器：离线网格位移法，秒级生成无裂缝、可直接打印的 STL | Offline mesh-displacement knurling — crack-free, print-ready STL in seconds | 新建仓库 |
 | **[Honor Pencil Keyboard Research](https://github.com/difaandailisi/honor-pencil-keyboard-research)** | 荣耀 Magic-Pencil 3 与磁吸键盘研究档案：Sunshine/Moonlight V+ Windows Ink、GATT/HOGP 协议、键值全表、ADB 功能清单与故障归因 | 新建仓库 |
 | **[Paperfly Snap Layout](https://github.com/difaandailisi/paperfly-snap-layout)** | Minimal PC desktop snap-layout patch for businiaoyo/paperfly-stage | 新建仓库 |
 | **[Esp01s Servo Finger Switch](https://github.com/difaandailisi/esp01s-servo-finger-switch)** | ESP-01S + SG90 舵机远程手指开关：点灯 Blinker 固件、App 界面配置、接线图与 STL 模型 | 新建仓库 |
@@ -209,6 +211,22 @@ MIT 许可。维护 / 贡献须知见仓库内的 `AGENTS.md`。
 
 ---
 
+## Workbuddy Capability Router Hook
+
+WorkBuddy capability-router hook & per-session skill attention ledger (fail-open, directory-whitelisted)
+
+> 本条目由 Profile 同步 Action 自动生成。编辑 profile-data.json 可改为完整介绍。
+
+---
+
+## Cylindrical Knurl
+
+圆柱面菱形滚花生成器：离线网格位移法，秒级生成无裂缝、可直接打印的 STL | Offline mesh-displacement knurling — crack-free, print-ready STL in seconds
+
+> 本条目由 Profile 同步 Action 自动生成。编辑 profile-data.json 可改为完整介绍。
+
+---
+
 ## Honor Pencil Keyboard Research
 
 荣耀 Magic-Pencil 3 与磁吸键盘研究档案：Sunshine/Moonlight V+ Windows Ink、GATT/HOGP 协议、键值全表、ADB 功能清单与故障归因
@@ -321,6 +339,8 @@ Screenshots for Microsoft Edge Add-ons developer enrollment bug report
 | 123 云盘助手技能 | CC BY-SA 4.0 |
 | RikkaHub 聊天记录和文件导出 | MIT |
 | dsh-capability-router | MIT |
+| workbuddy-capability-router-hook | MIT |
+| cylindrical-knurl | MIT |
 | honor-pencil-keyboard-research | MIT |
 | paperfly-snap-layout | 未声明 |
 | esp01s-servo-finger-switch | MIT |
